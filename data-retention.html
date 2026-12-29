@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Retention Policy — Class OS</title>
+<style>
+:root{--ink:#15202b;--mut:#5b6b7c;--line:#e3e8ee;--brand:#1976D2}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:var(--ink);background:#f7f9fc}
+header{background:var(--brand);color:#fff;padding:22px 20px}
+header a{color:#fff;text-decoration:none;font-weight:700;font-size:18px}
+main{max-width:820px;margin:0 auto;padding:32px 20px 72px;background:#fff;border:1px solid var(--line);border-top:none}
+h1{font-size:28px;margin:.2em 0 .6em;line-height:1.25}
+h2{font-size:20px;margin:2em 0 .6em;padding-top:.8em;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:1.6em 0 .5em}
+table{border-collapse:collapse;width:100%;margin:1.2em 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#f1f5f9}
+blockquote{margin:1.2em 0;padding:12px 16px;background:#fff8e1;border-left:4px solid #f0b429;border-radius:4px}
+blockquote p{margin:.3em 0}
+code{background:#f1f5f9;padding:2px 5px;border-radius:3px;font-size:14px}
+hr{border:none;border-top:1px solid var(--line);margin:2em 0}
+footer{max-width:820px;margin:0 auto;padding:18px 20px 60px;color:var(--mut);font-size:14px}
+footer a{color:var(--brand)}
+@media(max-width:600px){main{padding:22px 16px 56px}h1{font-size:23px}table{font-size:14px}}
+</style></head><body>
+<header><a href="/">Class OS</a></header>
+<main><h1>Data Retention Policy — Class OS</h1>
+<p><strong>Effective date:</strong> 30 December 2026
+<strong>Last updated:</strong> 5 December 2026</p>
+<p>We keep personal data only as long as it serves the purpose it was collected for, or
+as long as a law requires. This page says exactly how long.</p>
+<hr />
+<h2>The schedule</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Retention period</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Teacher account &amp; profile</td>
+<td>While the account is active</td>
+<td>Needed to run the service</td>
+</tr>
+<tr>
+<td>Student records, attendance, fees, notes</td>
+<td>While the teacher's account is active</td>
+<td>The teacher's working records</td>
+</tr>
+<tr>
+<td>A student deleted by the teacher</td>
+<td><strong>30 days</strong>, then erased</td>
+<td>Grace period for accidental deletion</td>
+</tr>
+<tr>
+<td>Teacher account deleted by the teacher</td>
+<td><strong>30 days</strong>, then erased with all its data</td>
+<td>Grace period, then erasure</td>
+</tr>
+<tr>
+<td>Subscription lapsed / unpaid</td>
+<td><strong>90 days</strong> dormant, then erased</td>
+<td>So an account can be revived</td>
+</tr>
+<tr>
+<td>Class OS subscription payment &amp; invoice records</td>
+<td><strong>8 years</strong></td>
+<td>Required by Indian tax and company law</td>
+</tr>
+<tr>
+<td>Support tickets and replies</td>
+<td><strong>2 years</strong> from closure</td>
+<td>Service history, dispute handling</td>
+</tr>
+<tr>
+<td>Guardian-consent records</td>
+<td>For as long as the student record exists, <strong>+ 3 years</strong></td>
+<td>Proof that consent was taken</td>
+</tr>
+<tr>
+<td>Push notification tokens</td>
+<td>Until logout, uninstall, or <strong>180 days</strong> inactive</td>
+<td>No use beyond delivery</td>
+</tr>
+<tr>
+<td>Error and crash logs</td>
+<td><strong>90 days</strong></td>
+<td>Debugging</td>
+</tr>
+<tr>
+<td>Security / access audit logs</td>
+<td><strong>1 year</strong></td>
+<td>Breach investigation</td>
+</tr>
+<tr>
+<td>Backups</td>
+<td>Rolling, overwritten within <strong>30 days</strong></td>
+<td>Disaster recovery</td>
+</tr>
+<tr>
+<td>Marketing leads (<code>teacher_leads</code>)</td>
+<td><strong>2 years</strong>, or until the person asks us to delete</td>
+<td>Follow-up</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>How erasure works</h2>
+<ul>
+<li>"Erased" means deleted from the live database and overwritten in backups within the
+  backup cycle (<strong>30 days</strong>). It is not a hidden or soft delete.</li>
+<li>Where we must keep something longer by law — a tax invoice, for example — we keep
+  <strong>only that record</strong>, and nothing else about the person.</li>
+<li>Anonymised, aggregate counts (for example "how many classes used the app in March")
+  are not personal data and may be kept indefinitely.</li>
+</ul>
+<hr />
+<h2>Asking us to delete sooner</h2>
+<p>Email <strong>manasi@educarelabs.in</strong> or use <em>Settings → Delete account</em> in the app. We acknowledge
+within <strong>24 hours</strong> and complete the deletion within <strong>30 days</strong>.</p>
+<p>A parent or legal guardian may ask for a student's data to be erased. We act within
+<strong>7 working days</strong> and inform the teacher.</p></main>
+<footer>© <span id="y"></span> EducareLabs (Manasi Amey Bhadkamkar) ·
+<a href="privacy-policy.html">Privacy</a> ·
+<a href="terms-of-service.html">Terms</a> ·
+<a href="refund-cancellation-policy.html">Refunds</a> ·
+<a href="data-retention-policy.html">Retention</a> ·
+<a href="support-sla.html">Support</a>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</footer></body></html>
